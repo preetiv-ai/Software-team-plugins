@@ -1,0 +1,26 @@
+{
+  "name": "03-ux",
+  "version": "1.0.0",
+  "description": "UX/UI Designer: industry-aligned specialist workflows, evidence-based deliverables and human-reviewed handovers.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "03-UX - UX/UI Designer",
+    "shortDescription": "UX/UI Designer specialist team",
+    "longDescription": "UX/UI Designer: industry-aligned specialist workflows, evidence-based deliverables and human-reviewed handovers.",
+    "category": "Productivity",
+    "capabilities": [
+      "UX Researcher",
+      "UX Designer",
+      "UI Designer",
+      "Service Designer",
+      "Interaction Designer",
+      "Information Architect",
+      "Accessibility Specialist",
+      "Design System Specialist",
+      "UX Writer"
+    ],
+    "defaultPrompt": [
+      "Use 03-UX to assess the supplied project context and prepare a review package."
+    ]
+  }
+}

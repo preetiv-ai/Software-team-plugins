@@ -1,0 +1,28 @@
+{
+  "name": "06-ops",
+  "version": "1.0.0",
+  "description": "DevOps Engineer: industry-aligned specialist workflows, evidence-based deliverables and human-reviewed handovers.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "06-OPS - DevOps Engineer",
+    "shortDescription": "DevOps Engineer specialist team",
+    "longDescription": "DevOps Engineer: industry-aligned specialist workflows, evidence-based deliverables and human-reviewed handovers.",
+    "category": "Productivity",
+    "capabilities": [
+      "DevOps Engineer",
+      "Platform Engineer",
+      "Cloud Infrastructure Engineer",
+      "Site Reliability Engineer (SRE)",
+      "DevSecOps Engineer",
+      "Database Administrator (DBA)",
+      "MLOps / LLMOps Engineer",
+      "Release Manager",
+      "IT Service Management Specialist",
+      "FinOps Specialist",
+      "Technical Writer"
+    ],
+    "defaultPrompt": [
+      "Use 06-OPS to assess the supplied project context and prepare a review package."
+    ]
+  }
+}

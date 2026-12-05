@@ -1,0 +1,26 @@
+{
+  "name": "02-sa",
+  "version": "1.0.0",
+  "description": "Solution Architect: industry-aligned specialist workflows, evidence-based deliverables and human-reviewed handovers.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "02-SA - Solution Architect",
+    "shortDescription": "Solution Architect specialist team",
+    "longDescription": "Solution Architect: industry-aligned specialist workflows, evidence-based deliverables and human-reviewed handovers.",
+    "category": "Productivity",
+    "capabilities": [
+      "Enterprise Architect",
+      "Solution Architect",
+      "Software Architect",
+      "Data Architect",
+      "AI Solutions Architect",
+      "Integration Architect",
+      "Cloud Architect",
+      "Security Architect",
+      "Healthcare Interoperability Architect"
+    ],
+    "defaultPrompt": [
+      "Use 02-SA to assess the supplied project context and prepare a review package."
+    ]
+  }
+}

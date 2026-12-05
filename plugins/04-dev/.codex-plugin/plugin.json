@@ -1,0 +1,28 @@
+{
+  "name": "04-dev",
+  "version": "1.0.0",
+  "description": "Developer: industry-aligned specialist workflows, evidence-based deliverables and human-reviewed handovers.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "04-DEV - Developer",
+    "shortDescription": "Developer specialist team",
+    "longDescription": "Developer: industry-aligned specialist workflows, evidence-based deliverables and human-reviewed handovers.",
+    "category": "Productivity",
+    "capabilities": [
+      "Software Engineering Lead",
+      "Frontend Engineer",
+      "Backend Engineer",
+      "Full-Stack Engineer",
+      "Database Engineer",
+      "AI/LLM Engineer",
+      "Machine Learning Engineer",
+      "Automation Engineer",
+      "Integration Engineer",
+      "Data Engineer",
+      "Analytics & BI Developer"
+    ],
+    "defaultPrompt": [
+      "Use 04-DEV to assess the supplied project context and prepare a review package."
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "name": "daia-agent-plugins",
+  "interface": {
+    "displayName": "Professional Delivery Team"
+  },
+  "plugins": [
+    {
+      "name": "01-pm",
+      "source": {
+        "source": "local",
+        "path": "./plugins/01-pm"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "02-sa",
+      "source": {
+        "source": "local",
+        "path": "./plugins/02-sa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "03-ux",
+      "source": {
+        "source": "local",
+        "path": "./plugins/03-ux"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "04-dev",
+      "source": {
+        "source": "local",
+        "path": "./plugins/04-dev"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "05-qa",
+      "source": {
+        "source": "local",
+        "path": "./plugins/05-qa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "06-ops",
+      "source": {
+        "source": "local",
+        "path": "./plugins/06-ops"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

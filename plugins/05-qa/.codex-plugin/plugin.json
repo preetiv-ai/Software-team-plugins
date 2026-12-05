@@ -1,0 +1,30 @@
+{
+  "name": "05-qa",
+  "version": "1.0.0",
+  "description": "Quality & Governance: industry-aligned specialist workflows, evidence-based deliverables and human-reviewed handovers.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "05-QA - Quality & Governance",
+    "shortDescription": "Quality & Governance specialist team",
+    "longDescription": "Quality & Governance: industry-aligned specialist workflows, evidence-based deliverables and human-reviewed handovers.",
+    "category": "Productivity",
+    "capabilities": [
+      "QA Lead / Test Manager",
+      "Functional QA Engineer",
+      "Test Automation Engineer",
+      "Performance Test Engineer",
+      "Data Quality Specialist",
+      "AI Evaluation Specialist",
+      "Application Security Specialist",
+      "Privacy & Compliance Specialist",
+      "Data Governance Specialist",
+      "M\u0101ori Data Sovereignty Specialist",
+      "Clinical Safety Specialist",
+      "AI Governance & Risk Specialist",
+      "UAT Coordinator"
+    ],
+    "defaultPrompt": [
+      "Use 05-QA to assess the supplied project context and prepare a review package."
+    ]
+  }
+}

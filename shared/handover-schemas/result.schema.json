@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "task_id",
+    "use_case_id",
+    "context_version",
+    "role",
+    "status",
+    "deliverables",
+    "blockers",
+    "review_required"
+  ],
+  "properties": {
+    "task_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "use_case_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "context_version": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "role": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "submitted",
+        "blocked"
+      ]
+    },
+    "deliverables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "version"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "review_required": {
+      "const": true
+    },
+    "evidence": {
+      "type": "array"
+    },
+    "proposed_changes": {
+      "type": "array"
+    },
+    "next_role": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
